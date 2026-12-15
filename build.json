@@ -1,0 +1,22 @@
+{
+  "AppName": "What's Locking This File",
+  "ZipName": "Whats-Locking-This-File",
+  "EntryScript": "src\\Whats-Locking-This-File.ps1",
+  "Icon": "assets\\Whats-Locking-This-File.ico",
+  "Side": "Home",
+  "Description": "PowerShell/WPF tool for finding out which program is stopping a file being deleted or moved, and closing it",
+  "RequireAdmin": false,
+  "Release": {
+    "Files": {
+      "Whats-Locking-This-File.ps1": "src\\Whats-Locking-This-File.ps1",
+      "New-WhatsLockingThisFileShortcut.ps1": "src\\New-WhatsLockingThisFileShortcut.ps1",
+      "What's Locking This File.cmd": "release\\What's Locking This File.cmd",
+      "assets\\Whats-Locking-This-File.ico": "assets\\Whats-Locking-This-File.ico",
+      "assets\\Whats-Locking-This-File.png": "assets\\Whats-Locking-This-File.png",
+      "README.md": "README.md",
+      "CHANGELOG.md": "CHANGELOG.md",
+      "LICENSE": "LICENSE"
+    },
+    "Shortcut": "New-WhatsLockingThisFileShortcut.ps1"
+  }
+}
