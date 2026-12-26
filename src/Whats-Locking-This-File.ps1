@@ -37,7 +37,7 @@ $ErrorActionPreference = 'Stop'
 # The version lives here and in CHANGELOG.md; Build.cmd stops if they disagree.
 # Two-digit minor: 1.00, 1.01 ... 1.10. The release folder is "What's Locking This File v<version>".
 $script:AppName     = 'What''s Locking This File'
-$script:AppVersion  = '1.00'
+$script:AppVersion  = '1.01'
 $script:Description = 'PowerShell/WPF tool for finding out which program is stopping a file being deleted or moved, and closing it'
 $script:Copyright   = 'Copyright (c) 2026 Jason Rhodes'
 $script:RepoUrl     = 'https://github.com/jason4bury/Whats-Locking-This-File'
@@ -288,7 +288,7 @@ function Test-DarkLook {
         'Dark' { return $true }
         'System' {
             try { return ([int](Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' -Name AppsUseLightTheme -ErrorAction Stop).AppsUseLightTheme -eq 0) }
-            catch { return $false }
+            catch { return $false }  # no theme setting in the registry: use the light look
         }
         default { return $false }
     }
@@ -959,7 +959,7 @@ function Test-SameProcess($Item) {
         $p = Get-Process -Id $Item.Pid -ErrorAction Stop
         if (-not $Item.StartTicks) { return $true }
         return [Math]::Abs($p.StartTime.ToFileTime() - $Item.StartTicks) -lt 20000000   # 2 seconds
-    } catch { return $false }
+    } catch { return $false }  # the process has ended (or can't be read)
 }
 #endregion FINDING
 

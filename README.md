@@ -6,7 +6,7 @@
 
 Find out which program is stopping a file being deleted or moved, and close it.
 
-![Version](https://img.shields.io/badge/version-v1.00-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Whats-Locking-This-File)
+![Version](https://img.shields.io/badge/version-v1.01-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/Whats-Locking-This-File)
 
 ## ✨ Features
 
@@ -33,7 +33,7 @@ What's Locking This File? is a PowerShell/WPF tool for when Windows says a file 
 - Admin rights only to close programs that run as admin, or to stop Windows services (Windows asks each time).
 ## 📦 Installation
 
-1. Download `Whats-Locking-This-File-v1.00.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
+1. Download `Whats-Locking-This-File-v1.01.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
 2. Double-click **What's Locking This File.cmd** in the unzipped folder. It makes a **What's Locking This File** shortcut there and in the Start menu, and starts the tool. From then on, use the shortcut, the Start menu or a pinned taskbar button.
 
 Nothing is installed and no Windows settings are changed. The shortcut runs the script with PowerShell's execution policy bypassed for that run only.
