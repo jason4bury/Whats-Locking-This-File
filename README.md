@@ -33,7 +33,7 @@ What's Locking This File? is a PowerShell/WPF tool for when Windows says a file 
 - Admin rights only to close programs that run as admin, or to stop Windows services (Windows asks each time).
 ## 📦 Installation
 
-1. Download `Whats-Locking-This-File-v1.01.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
+1. Download `Whats-Locking-This-File-v1.02.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
 2. Double-click **What's Locking This File.cmd** in the unzipped folder. It makes a **What's Locking This File** shortcut there and in the Start menu, and starts the tool. From then on, use the shortcut, the Start menu or a pinned taskbar button.
 
 Nothing is installed and no Windows settings are changed. The shortcut runs the script with PowerShell's execution policy bypassed for that run only.
